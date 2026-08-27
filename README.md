@@ -1,5 +1,3 @@
-# Quiz
-Python-based quiz game with user registration, login authentication, password validation, randomized questions, answer checking, scoring, and mistake tracking.
 # Quiz Game 🎯
 
 A simple command-line quiz game built with Python. The project includes user registration and login, password validation, randomized questions, answer checking, scoring, and mistake tracking.
